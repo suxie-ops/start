@@ -5,7 +5,6 @@ public class Main {
         System.out.println(person.toString());
         Student s = new Student("Xiao Ming", 12, 89);
         System.out.println(s.toString());
-        System.out.println(s.toString());
         System.out.println(person.toString());
         System.out.println("Hello Git");
         System.out.println("Hello Git2");
