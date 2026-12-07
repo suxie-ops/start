@@ -13,6 +13,7 @@ public class Main {
         System.out.println("Hello Git44");
         System.out.println("push Test");
         System.out.println("push Test2");
+        System.out.println("pull Test");
     }
 }
 
